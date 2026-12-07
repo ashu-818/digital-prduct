@@ -1,0 +1,38 @@
+npm notice run digital-product@0.1.0 build
+npm notice run next build
+▲ Next.js 16.5.0 (Turbopack)
+- Environments: .env
+✓ Running next.config.ts took 49ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 896ms
+  Running TypeScript ...
+  Finished TypeScript in 3.5s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/7) ...
+  Generating static pages using 11 workers (1/7) 
+  Generating static pages using 11 workers (3/7) 
+  Generating static pages using 11 workers (5/7) 
+✓ Generating static pages using 11 workers (7/7) in 436ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /attendance
+├ ƒ /dashboard
+├ ƒ /enquiries
+├ ○ /login
+├ ƒ /members
+├ ƒ /members/[id]
+├ ƒ /payments
+├ ƒ /plans
+├ ○ /reset-password
+├ ƒ /settings
+├ ○ /signup
+└ ƒ /tasks
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
